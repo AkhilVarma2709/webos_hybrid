@@ -1,0 +1,8 @@
+{
+  "name": "WebOS Hybrid",
+  "description": "A fully functional operating system interface combining iOS, Android, and Windows design philosophies.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
